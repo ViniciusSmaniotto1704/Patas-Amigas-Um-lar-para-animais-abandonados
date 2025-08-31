@@ -1,0 +1,122 @@
+body{
+        font-family: Arial,sans-serif;
+        background-color: #f9f7f2;
+    }
+
+
+#main-header{
+        background-color: #4a7c59;
+        color: white;
+        text-aling: center;
+        padding: 2rem;
+    }
+    
+    body{
+        font-family: Arial,sans-serif;
+        background-color: #f9f7f2;
+    }
+    
+
+
+    style       
+section img {
+            max-width: 100%;        
+            height: auto;           
+            display: block;         
+            margin: 20px 0;         
+            border-radius: 8px;     
+        }
+
+        /* Estilo geral */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #4a7c59;
+        }
+
+        header p {
+            color: #666;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #4a7c59;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            color: #4a7c59;
+        }
+        
+
+
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+    body{
+        font-family: Arial, sans-serif;
+        background-color:#fdf6f0;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header{
+        background-color:#4a7c59;
+        text-align: center;
+        padding: 20px;
+        border-bottom: 2x solid #4a7c59;
+    }
+    
+    header img{
+        border-radius: 10px;
+        margin-bottom: 10px;
+    
+    }
+    header h1{
+        font-size: 2.5em;
+        color: white;
+    }
+    
